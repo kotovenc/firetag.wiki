@@ -86,16 +86,28 @@ _Необходимо снова обновить пакеты, но уже в �
 
 **Примечание:** _файл requirements.txt лежал в архиве install_django.tat.gz. В нём находятся названия всех необходимых python-пакетов (Django и т.д). Вам необходимо переместить его в директорию с виртуальным окружением._
 
-     mv <полный путь к файлу> .
+     $ mv <полный путь к файлу> .
 
 По окончании установки убедитесь, что у вас работает тестовый сервер. Введите команду:
 
-     python manage.py runserver
+     $ python manage.py runserver
 
 Она должна выводить следующее:
 
-       
-Откройте браузер и введите в адресную строку:
+_Performing system checks..._
+
+_System check identified no issues (0 silenced)._
+
+_You have 13 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions._
+_Run 'python manage.py migrate' to apply them._
+
+_June 29, 2018 - 22:37:40_
+_Django version 1.11.13, using settings 'Firetag.settings'_
+_Starting development server at http://127.0.0.1:8000/_
+_Quit the server with CONTROL-C._
+
+Откройте браузер и введите в адресную строку URL localhost'а, указанный сервером.
+Если у вас загрузилась страница без ошибки с кодом  404, то поздравляю Вас! Вы поставили всё необходимое ПО и запустили сервер.
 
       
 ## Документация по Django:
