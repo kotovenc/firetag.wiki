@@ -112,6 +112,11 @@ _Quit the server with CONTROL-C._
 #  2. Информация по проекту
 
 ## 2.1.Суперпользователь(админ)
+
+Доступ к admin-панели:
+
+      http://127.0.0.1:8000/admin/
+
 **Login:** _admin_
 
 **Password:** _thirteen_
